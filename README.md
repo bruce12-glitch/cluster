@@ -154,4 +154,4 @@ near-still composition rather than stopping outright. The headline is a real
 
 ## Licence
 
-MIT.
+All rights reserved — see [LICENSE](LICENSE) for details.
